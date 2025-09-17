@@ -1,0 +1,14 @@
+/home/dv/Documents/diego_dev/practicaCsharp/bin/Debug/net8.0/practicaCsharp
+/home/dv/Documents/diego_dev/practicaCsharp/bin/Debug/net8.0/practicaCsharp.deps.json
+/home/dv/Documents/diego_dev/practicaCsharp/bin/Debug/net8.0/practicaCsharp.runtimeconfig.json
+/home/dv/Documents/diego_dev/practicaCsharp/bin/Debug/net8.0/practicaCsharp.dll
+/home/dv/Documents/diego_dev/practicaCsharp/bin/Debug/net8.0/practicaCsharp.pdb
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.AssemblyInfoInputs.cache
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.AssemblyInfo.cs
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.csproj.CoreCompileInputs.cache
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.dll
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/refint/practicaCsharp.dll
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.pdb
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/practicaCsharp.genruntimeconfig.cache
+/home/dv/Documents/diego_dev/practicaCsharp/obj/Debug/net8.0/ref/practicaCsharp.dll
